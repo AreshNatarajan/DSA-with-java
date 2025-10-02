@@ -4,7 +4,7 @@ public class BobbleSort {
 
     static ArrayList<Integer> list = new ArrayList<Integer>();
 
-    // Function that adds 10 random numbers to the list 
+    // Function that adds 5 random numbers to the list 
     // ************************************************//
 
     static void addListToData() {
